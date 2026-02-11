@@ -1,0 +1,19 @@
+/ {
+    /* Tạo một alias để dễ gọi trong code C */
+    aliases {
+        rf-tx = &rf_tx_node;
+        rf-rx = &rf_rx_node;
+    };
+
+    rf433_nodes {
+        compatible = "gpio-leds"; 
+        rf_tx_node: rf_tx_0 {
+            gpios = <&gpioa 8 GPIO_ACTIVE_HIGH>; // D7 trên Nucleo
+            label = "RF433 Transmit Pin";
+        };
+        rf_rx_node: rf_rx_0 {
+            gpios = <&gpioa 10 (GPIO_PULL_DOWN | GPIO_ACTIVE_HIGH)>; // D2 trên Nucleo
+            label = "RF433 Receive Pin";
+        };
+    };
+};
