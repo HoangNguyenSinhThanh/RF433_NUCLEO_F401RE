@@ -9,3 +9,6 @@ rf433_project/
     ├── rf433_rx.c          # Logic nhận và giải mã (ISR, State Machine)
     ├── rf433_rx.h
     └── protocol.h          # Định nghĩa cấu trúc Packet chung cho cả TX và RX
+
+
+Đây là project Zephyr
